@@ -35,7 +35,6 @@ Big 3:
 Footer
 
 # Calendar
-Calendar
 What we need for the calendar:
 1. Workshops
 2. Projects
